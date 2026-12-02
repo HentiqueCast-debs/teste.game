@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d0c">
+<meta name="description" content="Jogo da memória educativo sobre linguagem, respeito e Consciência Negra.">
+<title>Memória Digital das Palavras — Consciência Negra</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="topo">
+    <div class="selo">Semana da Consciência Negra · 3º Ano do Ensino Médio</div>
+    <h1>Memória Digital das Palavras</h1>
+    <p class="subtitulo">
+      Encontre os pares: cada <strong>expressão preconceituosa</strong> tem uma
+      <strong>alternativa respeitosa</strong> esperando por você. Ao acertar, descubra
+      o significado, o contexto e por que a palavra importa.
+    </p>
+  </header>
+
+  <div class="hud">
+    <div class="stat"><span class="rotulo">Pares</span><span class="valor" id="hud-pares">0 / 8</span></div>
+    <div class="stat"><span class="rotulo">Jogadas</span><span class="valor" id="hud-jogadas">0</span></div>
+    <div class="stat"><span class="rotulo">Precisão</span><span class="valor" id="hud-precisao">—</span></div>
+    <div class="stat"><span class="rotulo">Tempo</span><span class="valor" id="hud-tempo">00:00</span></div>
+    <button class="btn" id="btn-reiniciar" type="button">↻ Reiniciar</button>
+    <button class="btn" id="btn-som" type="button" aria-pressed="true">🔊 Som</button>
+  </div>
+
+  <div class="palco">
+
+    <section aria-label="Tabuleiro do jogo da memória">
+      <div class="board" id="board" aria-label="Cartas do jogo da memória"></div>
+    </section>
+
+    <aside class="painel" aria-live="polite">
+      <h2>Descobertas</h2>
+      <div class="barra" aria-hidden="true"><i id="barra-progresso"></i></div>
+      <div id="descoberta">
+        <div class="vazio">Vire duas cartas e encontre um par para ver a explicação.</div>
+      </div>
+      <p class="aviso">
+        As expressões aparecem entre aspas como <strong>objeto de análise</strong>,
+        nunca como incentivo ao uso. O objetivo é reconhecer, entender e substituir.
+      </p>
+    </aside>
+
+  </div>
+
+  <p class="rodape">
+    <strong>Atividade de Língua Portuguesa</strong> · Produção de Jogos Digitais ·
+    Jogo 2 — Memória Digital das Palavras
+  </p>
+
+</div>
+
+<!-- ============ MODAL FINAL ============ -->
+<div class="modal" id="modal-fim" role="dialog" aria-modal="true" aria-labelledby="titulo-fim">
+  <div class="modal-caixa">
+    <h2 id="titulo-fim">Todos os pares encontrados!</h2>
+    <p class="linha-fina">Você concluiu a Memória Digital das Palavras.</p>
+
+    <div class="fim-stats" id="fim-stats"></div>
+
+    <p class="fim-titulo-lista">O que você aprendeu</p>
+    <ul class="fim-lista" id="fim-lista"></ul>
+
+    <p class="reflexao">
+      Palavras não são só palavras: elas carregam histórias, feridas e poderes.
+      Trocar uma expressão preconceituosa por outra respeitosa é um gesto pequeno
+      no dia a dia e enorme na construção de uma sociedade antirracista.
+    </p>
+
+    <div class="modal-acoes">
+      <button class="btn destaque" id="btn-jogar-novamente" type="button">Jogar novamente</button>
+      <button class="btn" id="btn-fechar-fim" type="button">Fechar</button>
+    </div>
+  </div>
+</div>
+  <script src="script.js" defer></script>
+</body>
+</html>

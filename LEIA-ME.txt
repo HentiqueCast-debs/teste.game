@@ -1,0 +1,15 @@
+MEMÓRIA DIGITAL DAS PALAVRAS — CONSCIÊNCIA NEGRA
+
+Arquivos do projeto:
+- index.html: estrutura e conteúdo da página.
+- styles.css: cores, layout, animações e adaptação para celular.
+- script.js: cartas, regras, pontuação, cronômetro, sons e painel de descobertas.
+
+Como executar:
+1. Mantenha os três arquivos na mesma pasta.
+2. Abra o arquivo index.html em um navegador atualizado.
+3. Não é necessário instalar bibliotecas ou conectar à internet.
+
+O projeto usa HTML, CSS e JavaScript puros.
+O conteúdo foi organizado a partir dos dois materiais enviados: a estrutura HTML inicial
+e a versão completa com identidade visual e funcionamento do jogo.
